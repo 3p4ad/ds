@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>المنيو | 3P4AD Restaurant</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/menu.css">
+
+<link rel="stylesheet" href="css/cart.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header id="header">
+
+<div class="container">
+
+<a href="index.html" class="logo">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>3P4AD</span>
+
+</a>
+
+<nav id="nav">
+
+<ul>
+
+<li><a href="index.html">الرئيسية</a></li>
+
+<li><a href="about.html">من نحن</a></li>
+
+<li><a href="menu.html" class="active">المنيو</a></li>
+
+<li><a href="contact.html">اتصل بنا</a></li>
+
+</ul>
+
+</nav>
+
+<div class="header-icons">
+
+<button id="cart">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cart-count">0</span>
+
+</button>
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="page-hero">
+
+<div class="container">
+
+<h1>قائمة الطعام</h1>
+
+<p>
+
+اختر وجبتك المفضلة وأضفها إلى السلة ثم أرسل الطلب مباشرة عبر واتساب.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Search & Filters -->
+<!-- ========================= -->
+
+<section class="menu">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>قائمة الطعام</span>
+
+<h2>اختر وجبتك المفضلة</h2>
+
+<p>
+
+جميع الوجبات تُحضّر طازجة عند الطلب.
+
+</p>
+
+</div>
+
+<div class="menu-search">
+
+<input
+id="search"
+type="search"
+placeholder="ابحث عن وجبة...">
+
+</div>
+
+<div class="menu-filter">
+
+<button
+class="active"
+data-filter="all">
+
+الكل
+
+</button>
+
+<button
+data-filter="kebab">
+
+كباب
+
+</button>
+
+<button
+data-filter="burger">
+
+بركر
+
+</button>
+
+<button
+data-filter="shawarma">
+
+شاورما
+
+</button>
+
+<button
+data-filter="pizza">
+
+بيتزا
+
+</button>
+
+<button
+data-filter="appetizer">
+
+مقبلات
+
+</button>
+
+<button
+data-filter="drink">
+
+مشروبات
+
+</button>
+
+<button
+data-filter="dessert">
+
+حلويات
+
+</button>
+
+</div>
+
+<div class="menu-grid">
+
+<!-- المنتجات تُعرض تلقائياً بواسطة menu.js -->
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Side Cart -->
+<!-- ========================= -->
+
+<aside id="side-cart">
+
+    <div class="cart-header">
+
+        <h2>
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            سلة الطلبات
+
+        </h2>
+
+        <button id="close-cart">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <div id="cart-items" class="cart-body">
+
+        <div class="empty-cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <h3>
+
+                السلة فارغة
+
+            </h3>
+
+            <p>
+
+                أضف بعض الوجبات لتظهر هنا.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+
+            <h3>المجموع</h3>
+
+            <span id="cart-total">
+
+                0 د.ع
+
+            </span>
+
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- ========================= -->
+<!-- Customer Information -->
+<!-- ========================= -->
+
+<div class="cart-form">
+
+    <h3>
+
+        معلومات الطلب
+
+    </h3>
+
+    <input
+        type="text"
+        id="customer-name"
+        placeholder="الاسم الكامل">
+
+    <input
+        type="tel"
+        id="customer-phone"
+        placeholder="رقم الهاتف">
+
+    <input
+        type="text"
+        id="customer-address"
+        placeholder="العنوان">
+
+    <textarea
+        id="customer-notes"
+        rows="4"
+        placeholder="ملاحظات (اختياري)"></textarea>
+
+    <button
+        class="checkout-btn"
+        onclick="sendOrder()">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        إرسال الطلب عبر واتساب
+
+    </button>
+
+</div>
+
+</aside>
+
+<!-- ========================= -->
+<!-- Today's Offers -->
+<!-- ========================= -->
+
+<section class="offers">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>العروض</span>
+
+            <h2>عروض اليوم</h2>
+
+        </div>
+
+        <div class="offers-grid">
+
+            <div class="offer-card">
+
+                <img src="images/offers/offer1.webp"
+                     alt="عرض البركر">
+
+                <div class="offer-content">
+
+                    <h3>عرض البركر</h3>
+
+                    <p>
+
+                        بركر + بطاطا + مشروب
+
+                    </p>
+
+                    <span class="offer-price">
+
+                        10,000 د.ع
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="offer-card">
+
+                <img src="images/offers/offer2.webp"
+                     alt="عرض الكباب">
+
+                <div class="offer-content">
+
+                    <h3>عرض الكباب</h3>
+
+                    <p>
+
+                        كباب عراقي + مشروب
+
+                    </p>
+
+                    <span class="offer-price">
+
+                        12,000 د.ع
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="offer-card">
+
+                <img src="images/offers/offer3.webp"
+                     alt="عرض البيتزا">
+
+                <div class="offer-content">
+
+                    <h3>عرض البيتزا</h3>
+
+                    <p>
+
+                        بيتزا عائلية + مشروب
+
+                    </p>
+
+                    <span class="offer-price">
+
+                        18,000 د.ع
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Restaurant Features -->
+<!-- ========================= -->
+
+<section class="features">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>لماذا نحن؟</span>
+
+            <h2>ما الذي يميز مطعمنا؟</h2>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <h3>مكونات طازجة</h3>
+
+                <p>
+
+                    نستخدم أفضل المكونات الطازجة
+                    لتحضير جميع الوجبات.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <h3>توصيل سريع</h3>
+
+                <p>
+
+                    توصيل سريع مع الحفاظ على
+                    جودة الطعام.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3>جودة عالية</h3>
+
+                <p>
+
+                    نهتم بأدق التفاصيل لنقدم
+                    أفضل تجربة لعملائنا.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>دعم دائم</h3>
+
+                <p>
+
+                    خدمة عملاء متوفرة للرد
+                    على جميع استفساراتكم.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Instagram -->
+<!-- ========================= -->
+
+<section class="instagram">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>تابعنا</span>
+
+            <h2>تابعنا على إنستغرام</h2>
+
+            <p>
+
+                شاهد أحدث الوجبات والعروض اليومية.
+
+            </p>
+
+        </div>
+
+        <div class="instagram-box">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <h3>@3p4ad</h3>
+
+            <p>
+
+                انضم إلينا لمشاهدة أحدث الصور والعروض.
+
+            </p>
+
+            <a href="https://www.instagram.com/3p4ad?igsh=MXV5aXk0ZjA5ZDhoYg=="
+               target="_blank"
+               class="btn">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                زيارة الحساب
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FAQ -->
+<!-- ========================= -->
+
+<section class="faq">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>الأسئلة الشائعة</span>
+
+            <h2>هل لديك استفسار؟</h2>
+
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+
+                <h3>
+
+                    <i class="fa-solid fa-circle-question"></i>
+
+                    هل التوصيل متوفر؟
+
+                </h3>
+
+                <p>
+
+                    نعم، نوفر خدمة التوصيل إلى معظم مناطق المدينة.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    <i class="fa-solid fa-circle-question"></i>
+
+                    ما هي ساعات العمل؟
+
+                </h3>
+
+                <p>
+
+                    نعمل يومياً من الساعة 10:00 صباحاً حتى 12:00 منتصف الليل.
+
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+
+                    <i class="fa-solid fa-circle-question"></i>
+
+                    كيف أرسل الطلب؟
+
+                </h3>
+
+                <p>
+
+                    أضف الوجبات إلى السلة ثم اضغط على زر إرسال الطلب عبر واتساب.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Call To Action -->
+<!-- ========================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <div class="cta-content">
+
+            <span>جاهز للطلب؟</span>
+
+            <h2>
+
+                اطلب الآن واستمتع بأشهى الوجبات
+
+            </h2>
+
+            <p>
+
+                اختر وجبتك المفضلة من المنيو،
+                أضفها إلى السلة ثم أرسل الطلب
+                مباشرة عبر واتساب.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <button id="cart" class="btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    فتح السلة
+
+                </button>
+
+                <a href="https://wa.me/9647830929916"
+                   target="_blank"
+                   class="btn-outline">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    واتساب مباشر
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Footer -->
+<!-- ========================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-box">
+
+                <h3>3P4AD Restaurant</h3>
+
+                <p>
+
+                    نقدم أشهى الوجبات الطازجة
+                    بأفضل جودة وخدمة مميزة
+                    لتجربة لا تُنسى.
+
+                </p>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>روابط سريعة</h3>
+
+                <ul>
+
+                    <li><a href="index.html">الرئيسية</a></li>
+
+                    <li><a href="about.html">من نحن</a></li>
+
+                    <li><a href="menu.html">المنيو</a></li>
+
+                    <li><a href="contact.html">اتصل بنا</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>تواصل معنا</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    07830929916
+
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/3p4ad?igsh=MXV5aXk0ZjA5ZDhoYg==" target="_blank">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a href="https://wa.me/9647830929916" target="_blank">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 3P4AD Restaurant. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
+

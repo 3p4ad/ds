@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3P4AD Restaurant</title>
+
+    <meta name="description"
+        content="أفضل مطعم للمشاوي والكباب والبركر والشاورما مع إمكانية الطلب أونلاين وإرسال الطلب عبر واتساب.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+
+<header id="header">
+
+    <div class="container">
+
+        <a href="#" class="logo">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <span>alaa</span>
+
+        </a>
+
+        <nav id="nav">
+
+            <ul>
+
+                <li><a href="#home" class="active">الرئيسية</a></li>
+
+                <li><a href="#about">من نحن</a></li>
+
+                <li><a href="#menu">المنيو</a></li>
+
+                <li><a href="#offers">العروض</a></li>
+
+                <li><a href="#gallery">المعرض</a></li>
+
+                <li><a href="#contact">اتصل بنا</a></li>
+
+            </ul>
+
+        </nav>
+
+        <div class="header-icons">
+
+            <button id="theme">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <button id="cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </button>
+
+            <a href="https://wa.me/9647830929916"
+                class="whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </a>
+
+            <button id="menuBtn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<section id="home" class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="badge">
+            🔥 أفضل طعم... أفضل جودة
+        </span>
+
+        <h1>
+
+            أهلاً بكم في
+
+            <span>alaa Restaurant</span>
+
+        </h1>
+
+        <p>
+
+            استمتع بأشهى المشاوي والكباب والبركر والشاورما
+            مع خدمة توصيل سريعة وإمكانية الطلب مباشرة
+            عبر واتساب.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="btn">
+
+                اطلب الآن
+
+            </a>
+
+            <a href="#offers" class="btn-outline">
+
+                العروض
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+            <img src="images/hero/main-food.webp"
+                 alt="3P4AD Restaurant"
+                 loading="eager">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+
+<section id="about" class="about">
+
+    <div class="container">
+
+        <div class="about-image">
+
+            <img src="images/about/about.webp"
+                 alt="About Restaurant"
+                 loading="lazy">
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-subtitle">
+
+                من نحن
+
+            </span>
+
+            <h2>
+
+                نقدم لكم تجربة طعام
+                استثنائية بطعم لا يُنسى
+
+            </h2>
+
+            <p>
+
+                نستخدم أجود أنواع اللحوم والخضروات
+                الطازجة مع وصفات مميزة تمنحكم
+                تجربة فريدة في كل وجبة.
+
+            </p>
+
+            <div class="about-list">
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    جودة عالية
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    أسعار مناسبة
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    توصيل سريع
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    خدمة ممتازة
+
+                </div>
+
+            </div>
+
+            <a href="#menu" class="btn">
+
+                مشاهدة المنيو
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Featured Menu -->
+<!-- ========================= -->
+
+<section id="menu" class="featured-menu">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>🔥 أشهر الأطباق</span>
+
+            <h2>اختر وجبتك المفضلة</h2>
+
+            <p>
+                جميع الوجبات تُحضّر طازجة يوميًا باستخدام
+                أفضل المكونات.
+            </p>
+
+        </div>
+
+        <div class="menu-filter">
+
+            <button class="active" data-filter="all">الكل</button>
+            <button data-filter="kebab">كباب</button>
+            <button data-filter="grill">مشاوي</button>
+            <button data-filter="burger">بركر</button>
+            <button data-filter="shawarma">شاورما</button>
+
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- Item 1 -->
+
+            <div class="food-card" data-category="kebab">
+
+                <div class="food-image">
+
+                    <img src="images/menu/kebab1.webp"
+                         alt="كباب عراقي"
+                         loading="lazy">
+
+                    <span class="food-badge">
+                        الأكثر طلباً
+                    </span>
+
+                </div>
+
+                <div class="food-content">
+
+                    <h3>كباب عراقي</h3>
+
+                    <p>
+                        لحم طازج مشوي على الفحم
+                        مع الخبز والخضار.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="price">
+                            8,000 د.ع
+                        </span>
+
+                        <button class="add-cart">
+
+                            <i class="fa-solid fa-cart-plus"></i>
+
+                            إضافة
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Item 2 -->
+
+            <div class="food-card" data-category="burger">
+
+                <div class="food-image">
+
+                    <img src="images/menu/burger1.webp"
+                         alt="بركر لحم"
+                         loading="lazy">
+
+                </div>
+
+                <div class="food-content">
+
+                    <h3>بركر لحم</h3>
+
+                    <p>
+                        بركر لحم بقري مع جبنة
+                        وصوص خاص.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="price">
+                            7,500 د.ع
+                        </span>
+
+                        <button class="add-cart">
+
+                            <i class="fa-solid fa-cart-plus"></i>
+
+                            إضافة
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Item 3 -->
+
+            <div class="food-card" data-category="shawarma">
+
+                <div class="food-image">
+
+                    <img src="images/menu/shawarma1.webp"
+                         alt="شاورما دجاج"
+                         loading="lazy">
+
+                </div>
+
+                <div class="food-content">
+
+                    <h3>شاورما دجاج</h3>
+
+                    <p>
+                        شاورما دجاج مع البطاطا
+                        والثوم والمخلل.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="price">
+                            5,000 د.ع
+                        </span>
+
+                        <button class="add-cart">
+
+                            <i class="fa-solid fa-cart-plus"></i>
+
+                            إضافة
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Special Offers -->
+<!-- ========================= -->
+
+<section id="offers" class="offers">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>🔥 عروض اليوم</span>
+
+            <h2>استفد من أفضل العروض</h2>
+
+            <p>
+                عروض تتغير باستمرار، اطلب الآن قبل انتهاء العرض.
+            </p>
+
+        </div>
+
+        <div class="offers-grid">
+
+            <!-- Offer 1 -->
+
+            <div class="offer-card">
+
+                <div class="offer-image">
+
+                    <img src="images/offers/offer1.webp"
+                         alt="عرض الكباب"
+                         loading="lazy">
+
+                    <span>-20%</span>
+
+                </div>
+
+                <div class="offer-content">
+
+                    <h3>وجبة كباب عائلي</h3>
+
+                    <p>
+                        4 أسياخ كباب + بطاطا + مشروبات.
+                    </p>
+
+                    <div class="offer-price">
+
+                        <del>40,000 د.ع</del>
+
+                        <strong>32,000 د.ع</strong>
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                        إضافة للسلة
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Offer 2 -->
+
+            <div class="offer-card">
+
+                <div class="offer-image">
+
+                    <img src="images/offers/offer2.webp"
+                         alt="عرض البركر"
+                         loading="lazy">
+
+                    <span>جديد</span>
+
+                </div>
+
+                <div class="offer-content">
+
+                    <h3>وجبتا بركر</h3>
+
+                    <p>
+                        2 بركر + بطاطا + 2 بيبسي.
+                    </p>
+
+                    <div class="offer-price">
+
+                        <del>18,000 د.ع</del>
+
+                        <strong>15,000 د.ع</strong>
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                        إضافة للسلة
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Why Choose Us -->
+<!-- ========================= -->
+
+<section class="features">
+
+    <div class="container">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-fire-flame-curved"></i>
+
+            <h3>طازج يومياً</h3>
+
+            <p>
+                جميع الوجبات تُحضر عند الطلب.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>توصيل سريع</h3>
+
+            <p>
+                خدمة توصيل لجميع المناطق.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>أفضل جودة</h3>
+
+            <p>
+                مكونات طازجة ولحوم مختارة بعناية.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>دعم سريع</h3>
+
+            <p>
+                جاهزون لاستقبال طلباتكم طوال اليوم.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Gallery -->
+<!-- ========================= -->
+
+<section id="gallery" class="gallery">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>📸 معرض الصور</span>
+
+            <h2>شاهد أجمل أطباقنا</h2>
+
+            <p>
+                صور حقيقية لأشهى الوجبات التي نقدمها.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery1.webp"
+                     alt="Food 1"
+                     loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery2.webp"
+                     alt="Food 2"
+                     loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery3.webp"
+                     alt="Food 3"
+                     loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery4.webp"
+                     alt="Food 4"
+                     loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery5.webp"
+                     alt="Food 5"
+                     loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery/gallery6.webp"
+                     alt="Food 6"
+                     loading="lazy">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Customer Reviews -->
+<!-- ========================= -->
+
+<section class="reviews">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>⭐ آراء العملاء</span>
+
+            <h2>ماذا يقول عملاؤنا؟</h2>
+
+        </div>
+
+        <div class="reviews-grid">
+
+            <div class="review-card">
+
+                <img src="images/users/user1.webp" alt="Customer">
+
+                <h3>محمد أحمد</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    أفضل مطعم جربته، الأكل طازج والتوصيل سريع جدًا.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="images/users/user2.webp" alt="Customer">
+
+                <h3>سارة علي</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    البركر والكباب ممتازان، والتعامل راقٍ جدًا.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <img src="images/users/user3.webp" alt="Customer">
+
+                <h3>علي حسن</h3>
+
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p>
+                    الموقع سريع وسهل، والطلب وصل خلال نصف ساعة.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FAQ -->
+<!-- ========================= -->
+
+<section id="faq" class="faq">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>❓ الأسئلة الشائعة</span>
+
+            <h2>كل ما تريد معرفته</h2>
+
+        </div>
+
+        <div class="faq-box">
+
+            <details open>
+
+                <summary>
+                    هل يوجد توصيل؟
+                </summary>
+
+                <p>
+                    نعم، نوفر خدمة التوصيل لجميع المناطق القريبة.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    ما هي ساعات الدوام؟
+                </summary>
+
+                <p>
+                    يومياً من الساعة 11 صباحاً حتى 12 منتصف الليل.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    هل يمكن الطلب عبر واتساب؟
+                </summary>
+
+                <p>
+                    نعم، بعد إضافة المنتجات إلى السلة يمكنك إرسال الطلب مباشرة عبر واتساب.
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Contact -->
+<!-- ========================= -->
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>📞 تواصل معنا</span>
+
+            <h2>يسعدنا التواصل معكم</h2>
+
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <h3>الهاتف</h3>
+
+                    <p>07830929916</p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <h3>العنوان</h3>
+
+                    <p>أربيل - العراق</p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <h3>أوقات الدوام</h3>
+
+                    <p>11:00 صباحاً - 12:00 ليلاً</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-form">
+
+                <form>
+
+                    <input
+                        type="text"
+                        placeholder="الاسم الكامل"
+                        required>
+
+                    <input
+                        type="tel"
+                        placeholder="رقم الهاتف"
+                        required>
+
+                    <textarea
+                        rows="6"
+                        placeholder="اكتب رسالتك"></textarea>
+
+                    <button type="submit" class="btn">
+
+                        إرسال
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Google Map -->
+<!-- ========================= -->
+
+<section class="map-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>📍 موقعنا</span>
+
+            <h2>زورونا</h2>
+
+            <p>
+                يسعدنا استقبالكم في مطعم 3P4AD.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="map">
+
+        <iframe
+            src="https://www.google.com/maps?q=Erbil,Iraq&output=embed"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Instagram -->
+<!-- ========================= -->
+
+<section class="instagram">
+
+    <div class="container">
+
+        <div class="instagram-box">
+
+            <div class="instagram-content">
+
+                <span>
+
+                    تابعنا على إنستغرام
+
+                </span>
+
+                <h2>
+
+                    @3p4ad
+
+                </h2>
+
+                <p>
+
+                    شاهد أحدث الوجبات والعروض اليومية.
+
+                </p>
+
+            </div>
+
+            <a href="https://www.instagram.com/3p4ad?igsh=MXV5aXk0ZjA5ZDhoYg=="
+               target="_blank"
+               class="instagram-btn">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                زيارة الحساب
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Floating Buttons -->
+<!-- ========================= -->
+
+<a href="https://wa.me/9647830929916"
+   class="floating-whatsapp"
+   target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<button id="scrollTop">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+
+
+</button>
+
+
+
+
+
+
+
+
+<!-- ========================= -->
+<!-- Footer -->
+<!-- ========================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Logo -->
+
+            <div class="footer-box">
+
+                <a href="#" class="footer-logo">
+
+                    <i class="fa-solid fa-utensils"></i>
+
+                    <span>3P4AD</span>
+
+                </a>
+
+                <p>
+
+                    نقدم أفضل المشاوي والكباب والبركر
+                    والشاورما بأعلى جودة وطعم مميز
+                    مع خدمة توصيل سريعة.
+
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/3p4ad?igsh=MXV5aXk0ZjA5ZDhoYg=="
+                       target="_blank">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                    <a href="https://wa.me/9647830929916"
+                       target="_blank">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                    <a href="#">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#">
+
+                        <i class="fa-brands fa-tiktok"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="footer-box">
+
+                <h3>روابط سريعة</h3>
+
+                <ul>
+
+                    <li><a href="#home">الرئيسية</a></li>
+
+                    <li><a href="#about">من نحن</a></li>
+
+                    <li><a href="#menu">المنيو</a></li>
+
+                    <li><a href="#offers">العروض</a></li>
+
+                    <li><a href="#gallery">المعرض</a></li>
+
+                    <li><a href="#contact">اتصل بنا</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-box">
+
+                <h3>معلومات التواصل</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    07830929916
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    أربيل - العراق
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    يومياً 11:00 صباحاً - 12:00 ليلاً
+
+                </p>
+
+            </div>
+
+            <!-- Newsletter -->
+
+            <div class="footer-box">
+
+                <h3>اشترك بالعروض</h3>
+
+                <p>
+
+                    اكتب بريدك الإلكتروني ليصلك كل جديد.
+
+                </p>
+
+                <form class="newsletter">
+
+                    <input
+                        type="email"
+                        placeholder="البريد الإلكتروني">
+
+                    <button>
+
+                        اشتراك
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 جميع الحقوق محفوظة |
+
+                <strong>3P4AD Restaurant</strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+</body>
+
+</html>
+
